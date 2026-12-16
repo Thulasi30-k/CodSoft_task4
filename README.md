@@ -43,7 +43,6 @@ The GitHub Actions workflow performs the following steps:
 4. **Testing:** Executes the available Maven tests.
 5. **Verification:** Checks whether the build and verification process completes successfully.
 6. **Artifact Generation:** Generates the application package.
-
 ## AWS EC2 Deployment
 The application was manually deployed to an AWS EC2 instance.
 Deployment activities included:
@@ -84,7 +83,3 @@ Through this project, I gained practical knowledge of:
 - Monitoring workflow execution.
 - Basic Docker configuration.
 - Deploying web applications on AWS EC2.
-
----
-
-**Project completed as part of the CodSoft Internship Task 4.**
